@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Hurleys Process - Straight Grain</title>
+    <style>
+        html,body{height:100%;margin:0}
+        body{font-family:'Euphemia','Segoe UI',Tahoma, Geneva, Verdana, sans-serif; background-image: url('website pictures/-5saaao.jpg'); background-size:cover; background-repeat:no-repeat; background-position:center center; background-attachment:fixed; color:#111}
+        /* Fixed left side-panel */
+        .side-panel{width:220px;background:rgba(255,255,255,0.95);box-shadow:2px 0 12px rgba(0,0,0,0.10);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:40px 0 0 0;height:100vh;position:fixed;left:0;top:0;z-index:50}
+        .btn{display:block;width:160px;background:#1e73be;color:#fff;padding:14px 0;text-align:center;text-decoration:none;border-radius:6px;font-weight:600;margin:0 0 18px 0;font-size:1.1em;transition:background 0.2s}
+        .btn:hover{background:#155d93}
+        /* Page content offset so the fixed side-panel doesn't overlap */
+        .page{padding-left:240px}
+        /* Content wrapper keeps text readable over the wallpaper */
+        /* left-align main content instead of centering */
+        .wrap{max-width:1100px;margin:28px 32px;padding:24px;background:rgba(255,255,255,0.92);box-shadow:0 6px 18px rgba(0,0,0,0.12);border-radius:8px}
+        .back{display:inline-block;margin-bottom:12px;color:#1e73be;text-decoration:none;font-weight:600}
+        .process{display:grid;grid-template-columns:1fr;gap:18px}
+        .step{background:#fff;padding:14px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.06);display:grid;grid-template-columns:180px 1fr;gap:12px;align-items:center}
+        .step img{width:100%;max-width:160px;border-radius:6px}
+        .step h3{margin:0 0 6px}
+        @media (max-width:600px){ .step{grid-template-columns:1fr; text-align:center} .step img{margin:0 auto} }
+    </style>
+</head>
+<body>
+    <div class="side-panel">
+        <a href="home.html" aria-label="Home">
+            <img src="new business pics/IMG-20260128-WA0001.jpg" alt="Logo or Banner" style="width:180px;max-width:90%;margin-bottom:28px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.10);">
+        </a>
+        <a class="btn" href="products.html">Products</a>
+        <a class="btn" href="pens.html">Pens Process</a>
+        <a class="btn" href="hurleys.html">Hurleys Process</a>
+    </div>
+    <div class="page">
+    <div class="wrap">
+        <a class="back" href="home.html">← Back to home</a>
+        <h1>Hurleys Process</h1>
+        <p>Below are images and descriptions showing how we make our traditional wooden hurleys.</p>
+
+        <div class="process">
+            <div class="step">
+                <a class="lightbox" href="new business pics/20260128_200734.jpg"><img src="new business pics/20260128_200734.jpg" alt="Selecting ash wood"></a>
+                <div>
+                    <h3>1. Selecting the Wood</h3>
+                    <p>We source premium ash wood, hand-picking pieces for grain quality, straightness, and structural integrity. Each plank is inspected to ensure it will produce a durable and balanced hurley.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <a class="lightbox" href="new business pics/20260128_200753.jpg"><img src="new business pics/20260128_200753.jpg" alt="Shaping and turning"></a>
+                <div>
+                    <h3>2. Shaping &amp; Turning</h3>
+                    <p>Using traditional techniques, we shape the hurley blank, carefully crafting the handle and creating the iconic flat striking surface with precise angles for optimal performance.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <a class="lightbox" href="new business pics/Capture.JPG"><img src="new business pics/Capture.JPG" alt="Sanding and finishing"></a>
+                <div>
+                    <h3>3. Sanding &amp; Finishing</h3>
+                    <p>After shaping, we sand the hurley smooth through multiple grits. A protective finish is then applied to enhance the wood's natural beauty and provide durability for game play.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <a class="lightbox" href="new business pics/20260204_214750.jpg"><img src="new business pics/20260204_214750.jpg" alt="Quality inspection"></a>
+                <div>
+                    <h3>4. Quality Inspection &amp; Testing</h3>
+                    <p>Each hurley undergoes rigorous quality control, checking balance, weight distribution, and overall craftsmanship. The finished hurley is tested to ensure it meets traditional specifications and is ready for sport.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+        </div>
+        <div class="site-copyright" aria-hidden="false">© Straight Grain Creations 2026</div>
+        <style>
+            .site-copyright{position:fixed;right:12px;bottom:12px;background:rgba(255,255,255,0.92);color:#111;padding:6px 10px;border-radius:6px;font-size:0.85rem;box-shadow:0 2px 6px rgba(0,0,0,0.12);z-index:1001}
+            @media(max-width:520px){.site-copyright{right:8px;bottom:8px;font-size:0.75rem;padding:4px 8px}}
+        </style>
+    </body>
+</html>
+
+    <!-- Lightbox overlay + script -->
+    <style>
+        .lightbox-overlay{position:fixed;inset:0;display:none;align-items:center;justify-content:flex-start;background:rgba(0,0,0,0.85);z-index:9999;padding-left:240px;padding-top:20px;box-sizing:border-box}
+        .lightbox-inner{position:relative;max-width:80vw;max-height:80vh;padding:8px;box-sizing:border-box}
+        .lightbox-inner img,.lightbox-inner video{display:block;margin:0 auto;border-radius:6px;max-width:100%;max-height:calc(80vh - 80px);object-fit:contain}
+        .lightbox-caption{color:#fff;margin-top:8px;text-align:left;font-size:0.95rem}
+        .lightbox-close{position:absolute;top:8px;right:8px;background:#fff;color:#000;border-radius:50%;width:36px;height:36px;border:0;font-size:20px;cursor:pointer}
+    </style>
+    <div id="lightboxOverlay" class="lightbox-overlay" aria-hidden="true">
+        <div class="lightbox-inner">
+            <button id="lightboxClose" class="lightbox-close" aria-label="Close">×</button>
+            <img id="lightboxImage" src="" alt="" style="display:none">
+            <video id="lightboxVideo" controls style="display:none"></video>
+            <div id="lightboxCaption" class="lightbox-caption"></div>
+        </div>
+    </div>
+    <script>
+        (function(){
+            const overlay = document.getElementById('lightboxOverlay');
+            const img = document.getElementById('lightboxImage');
+            const caption = document.getElementById('lightboxCaption');
+            const closeBtn = document.getElementById('lightboxClose');
+
+            const video = document.getElementById('lightboxVideo');
+            function openLightbox(href, text){
+                // if it's a video, show the video element; otherwise show image
+                const isVideo = /\.mp4(\?|$)/i.test(href);
+                if(isVideo){
+                    img.style.display = 'none';
+                    video.style.display = 'block';
+                    video.src = href;
+                    video.play().catch(()=>{});
+                } else {
+                    video.pause(); video.src=''; video.style.display='none';
+                    img.style.display = 'block';
+                    img.src = href;
+                    img.alt = text || '';
+                }
+                caption.textContent = text || '';
+                overlay.style.display = 'flex';
+                overlay.setAttribute('aria-hidden','false');
+                document.body.style.overflow = 'hidden';
+            }
+            function closeLightbox(){
+                overlay.style.display = 'none';
+                overlay.setAttribute('aria-hidden','true');
+                img.src='';
+                img.style.display='none';
+                caption.textContent='';
+                if(video){ video.pause(); video.src=''; video.style.display='none'; }
+                document.body.style.overflow = '';
+            }
+
+            // attach to anchors with class 'lightbox' inside .process
+            document.querySelectorAll('.process a.lightbox').forEach(a => {
+                a.addEventListener('click', function(e){
+                    e.preventDefault();
+                    const href = this.getAttribute('href');
+                    // caption from nearby heading or img alt
+                    let text = '';
+                    const step = this.closest('.step');
+                    if(step){
+                        const h3 = step.querySelector('h3'); if(h3) text = h3.textContent.trim();
+                    }
+                    if(!text){ const im = this.querySelector('img'); if(im) text = im.alt || ''; }
+                    openLightbox(href, text);
+                })
+            });
+
+            overlay.addEventListener('click', function(e){ if(e.target === overlay) closeLightbox(); });
+            closeBtn.addEventListener('click', closeLightbox);
+            document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeLightbox(); });
+        })();
+    </script>
